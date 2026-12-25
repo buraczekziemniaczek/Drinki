@@ -1,0 +1,6 @@
+{
+  "name": "drinki",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node testy/barki.test.mjs" }
+}

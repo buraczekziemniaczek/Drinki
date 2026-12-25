@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Drinki</title>
+  <meta name="description" content="Mój barek i przepisy na drinki">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/ikona-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="ekran"></main>
+  <nav id="menu" aria-label="Menu główne">
+    <a href="#/drinki"><svg viewBox="0 0 24 24"><path d="M4 4h16l-8 9zM12 13v7M8 20h8"/></svg>Drinki</a>
+    <a href="#/barek"><svg viewBox="0 0 24 24"><path d="M10 3h4v5l2 3v10H8V11l2-3zM8 14h8"/></svg>Barek</a>
+    <a href="#/zakupy"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Zakupy<b id="ile-zakupow" hidden></b></a>
+    <a href="#/wiecej"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Więcej</a>
+  </nav>
+  <dialog id="okno"></dialog>
+  <div id="dymek" role="status" hidden></div>
+  <noscript>Aplikacja wymaga włączonego JavaScriptu.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
